@@ -16,6 +16,11 @@
     <project.reporting.outputEncoding>utf-8</project.reporting.outputEncoding>
   </properties>
 
+  <properties>
+      <!-- Use 8, 11, 17, or 21 depending on your project's target version -->
+      <maven.compiler.release>21</maven.compiler.release>
+  </properties>
+         
   <modules>
     <module>server</module>
     <module>webapp</module>
